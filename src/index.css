@@ -790,6 +790,9 @@ body {
   color: #fbbf24;
   font-size: 1.25rem;
   margin-bottom: 1rem;
+  display: flex;
+  justify-content: center;
+  gap: 0.25rem;
 }
 
 .testimonial-text {
